@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Krittish Barman | Full Stack Developer</title>
-<meta name="description" content="Portfolio of Krittish Barman, a full stack developer building with React, JavaScript and Python, with machine learning, data analysis, generative AI and cybersecurity internship experience.">
-<meta property="og:title" content="Krittish Barman | Full Stack Developer">
-<meta property="og:description" content="React, JavaScript and Python projects, plus hands-on cybersecurity internship experience.">
+<title>Krittish Barman | Full Stack Developer and AI/ML Enthusiast</title>
+<meta name="description" content="Portfolio of Krittish Barman, an MCA student and full stack developer working with React, JavaScript and Python, with machine learning, deep learning, generative AI and RAG, data analytics and cybersecurity internship experience.">
+<meta property="og:title" content="Krittish Barman | Full Stack Developer and AI/ML Enthusiast">
+<meta property="og:description" content="MCA student building with React, Python, machine learning and generative AI. Cybersecurity internship experience.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#07060f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237c3aed'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3EKB%3C/text%3E%3C/svg%3E">
@@ -33,7 +33,7 @@ section{padding:5.5rem 0}
 h2{font:700 clamp(2rem,5vw,3.1rem)/1.05 var(--head);letter-spacing:-.03em;margin-bottom:2.2rem}
 h3{font:700 1.15rem/1.3 var(--head);letter-spacing:-.01em}
 
-/* background: slow aurora, fine grid, cursor-free and fixed */
+/* background */
 .bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:var(--blob);will-change:transform;animation:drift 24s ease-in-out infinite alternate}
 .b1{width:46rem;height:46rem;background:#7c3aed;top:-16rem;right:-12rem}
@@ -56,7 +56,7 @@ nav a[aria-current=true]{color:var(--text);background:var(--card);box-shadow:ins
 .ib:hover{border-color:var(--acc)}
 #menuBtn{display:none}
 
-/* hero: one orchestrated entrance */
+/* hero */
 .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--hdr) + 3.5rem) 0 2.5rem}
 .hero .top{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
 h1{font:800 clamp(3.2rem,9vw,7rem)/.9 var(--head);letter-spacing:-.05em;margin-bottom:1.4rem}
@@ -70,7 +70,10 @@ h1 .ln:nth-child(2) span{animation-delay:.12s}
 .role{font:600 1.2rem var(--head);color:var(--acc);min-height:1.8em}
 .cur{display:inline-block;width:2px;height:1em;background:var(--acc);margin-left:3px;vertical-align:-.12em;animation:bl 1s steps(1) infinite}
 @keyframes bl{50%{opacity:0}}
+.tag{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:.7rem 0 .4rem}
+.tag li{font:500 .8rem var(--mono);padding:.28rem .7rem;border-radius:999px;border:1px solid color-mix(in srgb,var(--acc) 45%,var(--line));background:color-mix(in srgb,var(--acc) 10%,transparent);color:var(--text)}
 .lead{max-width:34rem;color:var(--mute);margin:.6rem 0 1.8rem;font-size:1.06rem}
+.lead strong{color:var(--text);font-weight:600}
 .btns{display:flex;flex-wrap:wrap;gap:.75rem}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:.65rem 1.4rem;border-radius:12px;font:600 .95rem var(--body);text-decoration:none;border:1px solid var(--line);cursor:pointer;color:var(--text);background:var(--card);transition:transform .2s,border-color .2s,box-shadow .2s}
 .btn:hover{border-color:var(--acc);transform:translateY(-2px)}
@@ -78,7 +81,7 @@ h1 .ln:nth-child(2) span{animation-delay:.12s}
 .links{display:flex;gap:1.4rem;margin-top:1.5rem;font-weight:500}
 .links a{color:var(--mute);padding:.3rem 0;transition:color .2s}.links a:hover{color:var(--acc)}
 
-/* code window replaces the photo */
+/* code window */
 .win{border:1px solid var(--line);border-radius:16px;background:var(--bg);background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 30px 80px -30px rgba(124,58,237,.55);overflow:hidden;animation:fade 1s .5s ease both,bob 7s 1.5s ease-in-out infinite alternate}
 @keyframes bob{to{transform:translateY(-10px)}}
 .win .bar2{display:flex;gap:.4rem;padding:.8rem 1rem;border-bottom:1px solid var(--line);align-items:center}
@@ -95,7 +98,7 @@ h1 .ln:nth-child(2) span{animation-delay:.12s}
 .stats strong{display:block;font:800 2.2rem/1 var(--head);letter-spacing:-.03em}
 .stats span{font-size:.9rem;color:var(--mute)}
 
-/* shared card with cursor spotlight */
+/* cards */
 .card{position:relative;border:1px solid var(--line);background:var(--card);border-radius:18px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:border-color .25s,transform .25s}
 .card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(167,139,250,.18),transparent 60%)}
 .card:hover{border-color:color-mix(in srgb,var(--acc) 60%,var(--line))}
@@ -103,7 +106,7 @@ h1 .ln:nth-child(2) span{animation-delay:.12s}
 
 /* tech strip */
 .mq{overflow:hidden;border-block:1px solid var(--line);background:var(--card);padding:1rem 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mt{display:flex;width:max-content;animation:slide 38s linear infinite}
+.mt{display:flex;width:max-content;animation:slide 44s linear infinite}
 .mq:hover .mt{animation-play-state:paused}
 .mt span{font:600 1.05rem var(--head);color:var(--mute);padding:0 1.4rem;white-space:nowrap}
 .mt span::after{content:"\25C6";margin-left:2.8rem;font-size:.6rem;color:var(--acc);vertical-align:.15em}
@@ -111,9 +114,11 @@ h1 .ln:nth-child(2) span{animation-delay:.12s}
 .totop{position:fixed;right:1rem;bottom:1rem;z-index:40;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;text-decoration:none;font-size:1.2rem;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .25s,transform .25s,border-color .2s}
 .totop.show{opacity:1;transform:none;pointer-events:auto}
 .totop:hover{border-color:var(--acc)}
+
 /* about */
 .about{display:grid;grid-template-columns:1.3fr 1fr;gap:2.5rem;align-items:start}
 .about p{color:var(--mute);max-width:37rem}.about p+p{margin-top:1rem}
+.about p strong{color:var(--text);font-weight:600}
 .facts{padding:1.6rem;display:grid;gap:1.1rem}
 .facts dt{font-weight:600;font-size:.85rem;color:var(--acc)}
 .facts dd{margin:0}
@@ -123,10 +128,11 @@ h1 .ln:nth-child(2) span{animation-delay:.12s}
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(6,1fr);gap:1.1rem}
 .sk{padding:1.5rem;grid-column:span 2}
-.sk.w{grid-column:span 3}
 .sk h3{margin-bottom:.9rem;display:flex;align-items:center;gap:.6rem}
 .sk h3::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--dot,var(--acc));box-shadow:0 0 14px var(--dot,var(--acc))}
 .sk:nth-child(2){--dot:var(--acc2)}.sk:nth-child(3){--dot:var(--acc3)}.sk:nth-child(5){--dot:var(--acc2)}.sk:nth-child(6){--dot:var(--acc3)}
+.sk.hl{border-color:color-mix(in srgb,var(--acc) 50%,var(--line))}
+.sk.hl .chips li{color:var(--text)}
 
 /* projects */
 .proj{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
@@ -136,7 +142,6 @@ h1 .ln:nth-child(2) span{animation-delay:.12s}
 .pj.lead{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.05fr;gap:2rem;border-color:color-mix(in srgb,var(--acc) 55%,var(--line))}
 .pj.lead h3{font-size:2rem;letter-spacing:-.03em}
 .pj.wip{border-style:dashed}
-.pj.wide{grid-column:1/-1}
 .pl{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:1.2rem;font-weight:600}
 .pl a{color:var(--acc);text-underline-offset:4px}
 .badge{display:inline-block;font-size:.82rem;font-weight:600;color:var(--mute);border:1px dashed var(--mute);border-radius:6px;padding:.1rem .6rem;margin-top:1rem;align-self:flex-start}
@@ -155,9 +160,11 @@ h1 .ln:nth-child(2) span{animation-delay:.12s}
 .tl::before{content:"";position:absolute;left:5px;top:.6rem;bottom:.6rem;width:2px;background:linear-gradient(var(--acc),var(--acc2),transparent)}
 .tl>.card{padding:1.4rem 1.5rem}
 .tl>.card::after{content:"";position:absolute;left:-1.8rem;top:1.7rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 20%,transparent)}
+.tl>.card.now::after{background:var(--acc)}
 .tl time{display:block;color:var(--acc);font-size:.88rem;font-weight:600;margin-bottom:.25rem}
 .tl p{color:var(--mute)}
 .tl ul{padding-left:1.1rem;color:var(--mute);margin-top:.7rem;display:grid;gap:.35rem}
+.pill{display:inline-block;margin-left:.5rem;font:600 .72rem var(--body);letter-spacing:.02em;color:var(--on);background:var(--acc);border-radius:999px;padding:.1rem .6rem;vertical-align:.15em}
 .certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;list-style:none;padding:0;margin-top:1rem}
 .certs li{padding:1.2rem 1.3rem}
 .certs span{display:block;color:var(--mute);font-size:.92rem;margin-top:.15rem}
@@ -179,7 +186,7 @@ input:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:1px;borde
 footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-size:.9rem}
 footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between}
 
-/* scroll reveal: only with JS, once */
+/* scroll reveal */
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
 .js .rv.in{opacity:1;transform:none}
 
@@ -190,7 +197,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-
   nav ul{flex-direction:column}
   nav a{padding:.8rem 1rem}
   .hero .top,.about,.contact,.pj.lead,.proj{grid-template-columns:1fr}
-  .sk,.sk.w{grid-column:1/-1}
+  .sk{grid-column:1/-1}
   .blob{filter:blur(60px)}.b1{width:28rem;height:28rem}.b2{width:24rem;height:24rem}.b3{display:none}
   .win{animation:fade 1s .5s ease both}
   .stats{grid-template-columns:1fr 1fr}
@@ -237,8 +244,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-
     <div class="top">
       <div>
         <h1 aria-label="Krittish Barman"><span class="ln" aria-hidden="true"><span>Krittish</span></span><span class="ln" aria-hidden="true"><span>Barman</span></span></h1>
-        <p class="role in1"><span class="sr">Full stack developer</span><span id="rt" aria-hidden="true">Full stack developer</span><span class="cur" aria-hidden="true"></span></p>
-        <p class="lead in2">I build web apps with React, JavaScript and Python, backed by SQL, REST APIs and solid computer science fundamentals. I also work with machine learning, data analysis and generative AI. A cybersecurity internship taught me to think about how things break. I'm looking for full-time junior developer roles.</p>
+        <p class="role in1"><span class="sr">Full stack developer and AI/ML enthusiast</span><span id="rt" aria-hidden="true">Full stack developer</span><span class="cur" aria-hidden="true"></span></p>
+        <ul class="tag in1" aria-label="Focus areas"><li>AI &amp; ML Enthusiast</li><li>Data Analytics</li><li>Deep Learning</li><li>Python</li><li>Generative AI &amp; RAG</li><li>Software Development</li></ul>
+        <p class="lead in2">I’m an <strong>MCA student</strong> at B. P. Poddar Institute of Management and Technology, Kolkata. I build web apps with React, JavaScript and Python, backed by SQL and REST APIs, and I work with machine learning, deep learning and generative AI. A cybersecurity internship taught me to think about how things break.</p>
         <div class="btns in3">
           <a class="btn p" href="#projects">See my projects</a>
           <a class="btn" href="Krittish_Barman_.pdf" download>Download résumé</a>
@@ -250,7 +258,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-
       </div>
       <div class="win" aria-hidden="true">
         <div class="bar2"><i></i><i></i><i></i><b>krittish.js</b></div>
-<pre><span class="l" style="--n:0"><span class="k">const</span> krittish = {</span><span class="l" style="--n:1">  role: <span class="s">"Full stack developer"</span>,</span><span class="l" style="--n:2">  build: [<span class="s">"React"</span>, <span class="s">"JavaScript"</span>, <span class="s">"Python"</span>],</span><span class="l" style="--n:3">  security: [<span class="s">"Kali"</span>, <span class="s">"Nmap"</span>, <span class="s">"Wireshark"</span>],</span><span class="l" style="--n:4">  ai: [<span class="s">"ML"</span>, <span class="s">"Data analysis"</span>, <span class="s">"GenAI"</span>],</span><span class="l" style="--n:5">  from: <span class="s">"Krishnanagar, India"</span>,</span><span class="l" style="--n:6">  openTo: <span class="s">"Junior developer roles"</span>,</span><span class="l" style="--n:7">};</span><span class="l" style="--n:8"><span class="c">// let's build something</span><span class="cur"></span></span></pre>
+<pre><span class="l" style="--n:0"><span class="k">const</span> krittish = {</span><span class="l" style="--n:1">  role: <span class="s">"Full stack developer"</span>,</span><span class="l" style="--n:2">  studying: <span class="s">"MCA, 2027"</span>,</span><span class="l" style="--n:3">  build: [<span class="s">"React"</span>, <span class="s">"Python"</span>, <span class="s">"SQL"</span>],</span><span class="l" style="--n:4">  ai: [<span class="s">"ML"</span>, <span class="s">"Deep Learning"</span>, <span class="s">"GenAI"</span>, <span class="s">"RAG"</span>],</span><span class="l" style="--n:5">  data: <span class="s">"Analytics"</span>,</span><span class="l" style="--n:6">  security: [<span class="s">"Kali"</span>, <span class="s">"Nmap"</span>],</span><span class="l" style="--n:7">  from: <span class="s">"Krishnanagar, India"</span>,</span><span class="l" style="--n:8">};</span><span class="l" style="--n:9"><span class="c">// let’s build something</span><span class="cur"></span></span></pre>
       </div>
     </div>
     <div class="stats rv">
@@ -262,20 +270,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-
   </div>
 </section>
 
-<div class="mq" aria-hidden="true"><div class="mt"><span>React.js</span><span>JavaScript</span><span>Python</span><span>Java</span><span>C</span><span>SQL</span><span>Node.js</span><span>Tailwind CSS</span><span>Machine Learning</span><span>Data Analysis</span><span>Generative AI</span><span>Claude API</span><span>Git and GitHub</span><span>Linux</span><span>Kali Linux</span><span>Nmap</span><span>Wireshark</span><span>Metasploit</span><span>Qiskit</span><span>React.js</span><span>JavaScript</span><span>Python</span><span>Java</span><span>C</span><span>SQL</span><span>Node.js</span><span>Tailwind CSS</span><span>Machine Learning</span><span>Data Analysis</span><span>Generative AI</span><span>Claude API</span><span>Git and GitHub</span><span>Linux</span><span>Kali Linux</span><span>Nmap</span><span>Wireshark</span><span>Metasploit</span><span>Qiskit</span></div></div>
+<div class="mq" aria-hidden="true"><div class="mt"><span>React.js</span><span>JavaScript</span><span>Python</span><span>Java</span><span>C</span><span>SQL</span><span>Node.js</span><span>Tailwind CSS</span><span>Machine Learning</span><span>Deep Learning</span><span>Data Analytics</span><span>Generative AI</span><span>RAG</span><span>Claude API</span><span>Git and GitHub</span><span>Linux</span><span>Kali Linux</span><span>Nmap</span><span>Wireshark</span><span>Qiskit</span><span>React.js</span><span>JavaScript</span><span>Python</span><span>Java</span><span>C</span><span>SQL</span><span>Node.js</span><span>Tailwind CSS</span><span>Machine Learning</span><span>Deep Learning</span><span>Data Analytics</span><span>Generative AI</span><span>RAG</span><span>Claude API</span><span>Git and GitHub</span><span>Linux</span><span>Kali Linux</span><span>Nmap</span><span>Wireshark</span><span>Qiskit</span></div></div>
 
 <section id="about"><div class="wrap">
   <h2 class="rv">About me</h2>
   <div class="about">
     <div class="rv">
-      <p>I'm from Krishnanagar, West Bengal. I finished my BCA at Global College of Science and Technology with a CGPA of 7.43.</p>
+      <p>I’m from Krishnanagar, West Bengal. I finished my BCA at Global College of Science and Technology with a CGPA of 7.43, and I’m now doing my <strong>MCA at B. P. Poddar Institute of Management and Technology</strong> in Kolkata (MAKAUT), expected to finish in June 2027.</p>
       <p>I like turning APIs into working interfaces, which is what Watchverse and my weather app are about. In summer 2024 I interned in system hacking at Webel Fujisoft Vara CoE, where I tested Wi-Fi and sandboxed Linux machines and wrote Python scripts to watch network traffic.</p>
-      <p>Right now I'm focusing on Python full-stack development with React and SQL and a security-first mindset, while I keep learning operating systems, computer networks, machine learning, data analysis, generative AI and quantum computing.</p>
+      <p>Right now I’m going deeper into <strong>AI and ML</strong>: data analytics, deep learning, and generative AI with retrieval-augmented generation (RAG). I pair that with Python full-stack development in React and SQL, and a security-first mindset.</p>
     </div>
     <div class="card facts rv" style="--d:.1s">
       <dl style="display:contents">
+        <div><dt>Currently</dt><dd>MCA student, B. P. Poddar Institute, Kolkata</dd></div>
         <div><dt>Based in</dt><dd>Krishnanagar, West Bengal, India</dd></div>
-        <div><dt>Looking for</dt><dd>Full-time junior developer roles</dd></div>
+        <div><dt>Open to</dt><dd>Internships and junior developer roles</dd></div>
         <div><dt>Outside coursework</dt><dd><ul class="chips" style="margin-top:.4rem"><li>Ethical hacking and CTFs</li><li>Open source</li><li>AI-powered projects</li><li>Tech blogging</li><li>Gaming</li><li>Learning new languages</li></ul></dd></div>
       </dl>
     </div>
@@ -285,12 +294,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-
 <section id="skills"><div class="wrap">
   <h2 class="rv">Skills</h2>
   <div class="skills">
-    <div class="card sk rv"><h3>Languages</h3><ul class="chips"><li>Python</li><li>Java</li><li>C</li><li>JavaScript (ES6+)</li><li>SQL</li><li>HTML5 and CSS3</li></ul></div>
-    <div class="card sk rv" style="--d:0.08s"><h3>Frontend</h3><ul class="chips"><li>React.js and Hooks</li><li>Tailwind CSS</li><li>Responsive design</li><li>API integration</li></ul></div>
-    <div class="card sk rv" style="--d:0.16s"><h3>Backend, cloud and tools</h3><ul class="chips"><li>REST APIs</li><li>Node.js (basics)</li><li>SQL databases</li><li>IBM Cloud fundamentals</li><li>Git and GitHub</li><li>Linux and shell scripting</li><li>VS Code</li></ul></div>
-    <div class="card sk rv"><h3>Security and networking</h3><ul class="chips"><li>Kali Linux</li><li>Nmap and Metasploit</li><li>Wireshark and Aircrack-ng</li><li>Penetration testing in sandboxes</li><li>Computer networks</li></ul></div>
-    <div class="card sk rv" style="--d:0.08s"><h3>AI, ML and data</h3><ul class="chips"><li>Machine learning</li><li>Data analysis with Python</li><li>Statistics</li><li>Generative AI</li><li>Prompt engineering</li><li>Claude API</li></ul></div>
-    <div class="card sk rv" style="--d:0.16s"><h3>Computer science core</h3><ul class="chips"><li>Data structures and algorithms</li><li>Object-oriented programming</li><li>Operating systems</li><li>Quantum computing basics with Qiskit</li></ul></div>
+    <div class="card sk hl rv"><h3>AI, ML and data</h3><ul class="chips"><li>Machine learning</li><li>Deep learning</li><li>Data analytics</li><li>Data analysis with Python</li><li>Generative AI and RAG</li><li>Prompt engineering</li><li>Claude API</li><li>Statistics</li></ul></div>
+    <div class="card sk rv" style="--d:0.08s"><h3>Languages</h3><ul class="chips"><li>Python</li><li>Java</li><li>C</li><li>JavaScript (ES6+)</li><li>SQL</li><li>HTML5 and CSS3</li></ul></div>
+    <div class="card sk rv" style="--d:0.16s"><h3>Frontend</h3><ul class="chips"><li>React.js and Hooks</li><li>Tailwind CSS</li><li>Responsive design</li><li>API integration</li></ul></div>
+    <div class="card sk rv"><h3>Backend, cloud and tools</h3><ul class="chips"><li>REST APIs</li><li>Node.js (basics)</li><li>SQL databases</li><li>IBM Cloud fundamentals</li><li>Git and GitHub</li><li>Linux and shell scripting</li><li>VS Code</li></ul></div>
+    <div class="card sk rv" style="--d:0.08s"><h3>Security and networking</h3><ul class="chips"><li>Kali Linux</li><li>Nmap and Metasploit</li><li>Wireshark and Aircrack-ng</li><li>Penetration testing in sandboxes</li><li>Computer networks</li></ul></div>
+    <div class="card sk rv" style="--d:0.16s"><h3>Computer science core</h3><ul class="chips"><li>Software development</li><li>Data structures and algorithms</li><li>Object-oriented programming</li><li>Operating systems</li><li>Quantum computing basics with Qiskit</li></ul></div>
   </div>
 </div></section>
 
@@ -318,7 +327,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-
       <ul class="chips"><li>React.js</li><li>Finance API</li><li>Chart.js</li></ul>
       <span class="badge">In development, not live yet</span>
     </article>
-   
   </div>
 </div></section>
 
@@ -342,6 +350,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-
 <section id="education"><div class="wrap">
   <h2 class="rv">Education</h2>
   <div class="tl">
+    <div class="card now rv"><time>Dec 2025 to Jun 2027</time><h3>MCA, Master of Computer Applications<span class="pill">Pursuing</span></h3><p>MAKAUT, B. P. Poddar Institute of Management and Technology, Kolkata. Focus on AI and ML, data analytics and software development. CGPA 7.38 so far.</p></div>
     <div class="card rv"><time>Sep 2022 to Jun 2025</time><h3>BCA, Bachelor of Computer Applications</h3><p>MAKAUT, Global College of Science and Technology. CGPA 7.43.</p></div>
     <div class="card rv"><time>2020 to 2022</time><h3>Higher Secondary (Class XII)</h3><p>WBCHSE, Kabi Bijoylal H.S. Institute. 75.2%.</p></div>
     <div class="card rv"><time>2020</time><h3>Madhyamik (Class X)</h3><p>WBBSE, Krishnanagar High School. 63%.</p></div>
@@ -433,7 +442,7 @@ if('IntersectionObserver' in window){
 /* role typewriter (static text is the fallback) */
 const rt=$('#rt');
 if(rt&&!rm){
-  const R=['Full stack developer','React and JavaScript builder','Cybersecurity learner','ML and GenAI explorer','AI workflow builder'];
+  const R=['Full stack developer','AI and ML enthusiast','Generative AI and RAG builder','React and JavaScript builder','Data analytics learner','Cybersecurity learner'];
   let i=0,c=R[0].length,del=true;
   const tick=()=>{
     if(del){c--;rt.textContent=R[i].slice(0,c);if(c===0){del=false;i=(i+1)%R.length}setTimeout(tick,35)}
